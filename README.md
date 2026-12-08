@@ -59,11 +59,3 @@ I am a Software Engineer with experience in startups and high-growth companies, 
   <img title="CI/CD" alt="CI/CD" width="30px" src="https://raw.githubusercontent.com/marwin1991/profile-technology-icons/refs/heads/main/icons/ci_cd.png" />
  
 </p>
-
----
-
-## 📊 GitHub Stats  
-
-<p>
-  <img align="center" src="https://github-readme-streak-stats.herokuapp.com?user=gustavobanares&theme=blue-navy" />
-</p>
